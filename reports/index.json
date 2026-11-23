@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261122-174545-pnx8",
+      "title": "Jade Hunteress",
+      "commanders": [
+        "Jade Hunteress"
+      ],
+      "guild": {
+        "id": "7CAFDB3A-E4F1-EF11-8465-0228F2FB5E53",
+        "name": "Operation Get Em",
+        "tag": "TEAM"
+      },
+      "dateStart": "2026-11-22T23:45:45.000Z",
+      "dateEnd": "2026-11-23T01:16:58.429Z",
+      "dateLabel": "11/22/2026, 5:45:45 PM - 11/22/2026, 7:16:58 PM",
+      "url": "https://jaybird0313-a11y.github.io/TEAM/?report=20261122-174545-pnx8",
+      "publishedBy": "jaybird0313-a11y",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 16,
+            "color": "#64748b"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 2,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 8,
+        "avgEnemySize": 8
+      }
+    },
+    {
       "id": "20261121-191620-rk6r",
       "title": "Rojo Drakkon",
       "commanders": [
