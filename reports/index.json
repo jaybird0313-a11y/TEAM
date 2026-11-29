@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261127-214513-nggs",
+      "title": "Legendary Jim",
+      "commanders": [
+        "Legendary Jim"
+      ],
+      "guild": {
+        "id": "7CAFDB3A-E4F1-EF11-8465-0228F2FB5E53",
+        "name": "Operation Get Em",
+        "tag": "TEAM"
+      },
+      "dateStart": "2026-11-28T03:45:13.000Z",
+      "dateEnd": "2026-11-28T04:38:37.831Z",
+      "dateLabel": "11/27/2026, 9:45:13 PM - 11/27/2026, 10:38:37 PM",
+      "url": "https://jaybird0313-a11y.github.io/TEAM/?report=20261127-214513-nggs",
+      "publishedBy": "jaybird0313-a11y",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 54,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 9,
+        "avgEnemySize": 20
+      }
+    },
+    {
       "id": "20261122-174545-pnx8",
       "title": "Jade Hunteress",
       "commanders": [
