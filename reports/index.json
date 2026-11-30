@@ -9,6 +9,36 @@
   },
   "entries": [
     {
+      "id": "20261129-190907-xpc8",
+      "title": "Grimin Rango, Jade Hunteress",
+      "commanders": [
+        "Grimin Rango",
+        "Jade Hunteress"
+      ],
+      "guild": {
+        "id": "7CAFDB3A-E4F1-EF11-8465-0228F2FB5E53",
+        "name": "Operation Get Em",
+        "tag": "TEAM"
+      },
+      "dateStart": "2026-11-30T01:09:07.000Z",
+      "dateEnd": "2026-11-30T01:49:43.409Z",
+      "dateLabel": "11/29/2026, 7:09:07 PM - 11/29/2026, 7:49:43 PM",
+      "url": "https://jaybird0313-a11y.github.io/TEAM/?report=20261129-190907-xpc8",
+      "publishedBy": "jaybird0313-a11y",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 46,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 9,
+        "avgEnemySize": 13
+      }
+    },
+    {
       "id": "20261128-193556-suhp",
       "title": "Jade Hunteress",
       "commanders": [
