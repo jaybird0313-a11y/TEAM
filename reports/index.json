@@ -5,9 +5,38 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.25.0"
+    "version": "3.25.2"
   },
   "entries": [
+    {
+      "id": "20261201-175650-7tgp",
+      "title": "Rojo Drakkon",
+      "commanders": [
+        "Rojo Drakkon"
+      ],
+      "guild": {
+        "id": "7CAFDB3A-E4F1-EF11-8465-0228F2FB5E53",
+        "name": "Operation Get Em",
+        "tag": "TEAM"
+      },
+      "dateStart": "2026-12-01T23:56:50.000Z",
+      "dateEnd": "2026-12-02T00:37:30.716Z",
+      "dateLabel": "12/1/2026, 5:56:50 PM - 12/1/2026, 6:37:30 PM",
+      "url": "https://jaybird0313-a11y.github.io/TEAM/?report=20261201-175650-7tgp",
+      "publishedBy": "jaybird0313-a11y",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 16,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 4,
+        "avgEnemySize": 4
+      }
+    },
     {
       "id": "20261201-200155-nwej",
       "title": "Rojo Drakkon",
