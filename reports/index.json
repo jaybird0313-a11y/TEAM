@@ -9,6 +9,41 @@
   },
   "entries": [
     {
+      "id": "20261219-190757-5ri8",
+      "title": "Jade Hunteress, Rose Of Aeons",
+      "commanders": [
+        "Jade Hunteress",
+        "Rose Of Aeons"
+      ],
+      "guild": {
+        "id": "7CAFDB3A-E4F1-EF11-8465-0228F2FB5E53",
+        "name": "Operation Get Em",
+        "tag": "TEAM"
+      },
+      "dateStart": "2026-12-20T01:07:57.000Z",
+      "dateEnd": "2026-12-20T02:02:44.127Z",
+      "dateLabel": "12/19/2026, 7:07:57 PM - 12/19/2026, 8:02:44 PM",
+      "url": "https://jaybird0313-a11y.github.io/TEAM/?report=20261219-190757-5ri8",
+      "publishedBy": "jaybird0313-a11y",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Green Borderlands",
+            "value": 17,
+            "color": "#22c55e"
+          },
+          {
+            "name": "Red Borderlands",
+            "value": 16,
+            "color": "#ef4444"
+          }
+        ],
+        "avgSquadSize": 8,
+        "avgEnemySize": 15
+      }
+    },
+    {
       "id": "20261218-212650-terw",
       "title": "Jade Hunteress",
       "commanders": [
