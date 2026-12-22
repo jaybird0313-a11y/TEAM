@@ -9,6 +9,45 @@
   },
   "entries": [
     {
+      "id": "20261221-194935-thj6",
+      "title": "Jade Hunteress",
+      "commanders": [
+        "Jade Hunteress"
+      ],
+      "guild": {
+        "id": "7CAFDB3A-E4F1-EF11-8465-0228F2FB5E53",
+        "name": "Operation Get Em",
+        "tag": "TEAM"
+      },
+      "dateStart": "2026-12-22T01:49:35.000Z",
+      "dateEnd": "2026-12-22T03:00:55.795Z",
+      "dateLabel": "12/21/2026, 7:49:35 PM - 12/21/2026, 9:00:55 PM",
+      "url": "https://jaybird0313-a11y.github.io/TEAM/?report=20261221-194935-thj6",
+      "publishedBy": "jaybird0313-a11y",
+      "summary": {
+        "borderlandsPct": 0.6363636363636364,
+        "mapSlices": [
+          {
+            "name": "Red Borderlands",
+            "value": 27,
+            "color": "#ef4444"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 16,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 1,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 10,
+        "avgEnemySize": 17
+      }
+    },
+    {
       "id": "20261220-203646-09gl",
       "title": "Jade Hunteress",
       "commanders": [
