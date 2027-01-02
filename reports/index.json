@@ -5,9 +5,38 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.37.1"
+    "version": "3.38.0"
   },
   "entries": [
+    {
+      "id": "20270101-211137-hsus",
+      "title": "Jade Hunteress",
+      "commanders": [
+        "Jade Hunteress"
+      ],
+      "guild": {
+        "id": "7CAFDB3A-E4F1-EF11-8465-0228F2FB5E53",
+        "name": "Operation Get Em",
+        "tag": "TEAM"
+      },
+      "dateStart": "2027-01-02T03:11:37.000Z",
+      "dateEnd": "2027-01-02T04:13:33.915Z",
+      "dateLabel": "1/1/2027, 9:11:37 PM - 1/1/2027, 10:13:33 PM",
+      "url": "https://jaybird0313-a11y.github.io/TEAM/?report=20270101-211137-hsus",
+      "publishedBy": "jaybird0313-a11y",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Red Borderlands",
+            "value": 30,
+            "color": "#ef4444"
+          }
+        ],
+        "avgSquadSize": 11,
+        "avgEnemySize": 37
+      }
+    },
     {
       "id": "20261228-184440-fbyi",
       "title": "Jade Hunteress",
